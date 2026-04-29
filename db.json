@@ -30,7 +30,7 @@
             "currency": "USD",
             "dimensions": "80x80 cm",
             "material": "Porcelain",
-            "inStock": true,
+            "inStock": false,
             "creator": "UrbanTiles Co.",
             "styleDescription": "Industrial style with a subtle matte texture",
             "tags": [
@@ -163,7 +163,7 @@
             "currency": "USD",
             "dimensions": "30x30 cm",
             "material": "Glass",
-            "inStock": true,
+            "inStock": false,
             "creator": "AquaDesign",
             "styleDescription": "Perfect for pools and bathrooms",
             "tags": [
