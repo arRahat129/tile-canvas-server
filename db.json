@@ -1,0 +1,271 @@
+{
+    "products": [
+        {
+            "id": "tile_001",
+            "title": "Ceramic Ocean Blue",
+            "description": "Premium ceramic tile with deep ocean blue glaze",
+            "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+            "category": "ceramic",
+            "price": 45.99,
+            "currency": "USD",
+            "dimensions": "60x60 cm",
+            "material": "Ceramic",
+            "inStock": true,
+            "creator": "TileCraft Studio",
+            "styleDescription": "Inspired by coastal interiors with glossy reflective finish",
+            "tags": [
+                "Blue",
+                "Glossy",
+                "Modern",
+                "Minimalist"
+            ]
+        },
+        {
+            "id": "tile_002",
+            "title": "Matte Grey Stone",
+            "description": "Elegant matte finish stone-look tile",
+            "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+            "category": "porcelain",
+            "price": 55.5,
+            "currency": "USD",
+            "dimensions": "80x80 cm",
+            "material": "Porcelain",
+            "inStock": true,
+            "creator": "UrbanTiles Co.",
+            "styleDescription": "Industrial style with a subtle matte texture",
+            "tags": [
+                "Grey",
+                "Industrial",
+                "Matte"
+            ]
+        },
+        {
+            "id": "tile_003",
+            "title": "Classic Marble White",
+            "description": "Luxury marble tile with natural veining",
+            "image": "https://images.unsplash.com/photo-1582582429416-7f0d39f6c8c1",
+            "category": "marble",
+            "price": 75.0,
+            "currency": "USD",
+            "dimensions": "100x100 cm",
+            "material": "Marble",
+            "inStock": true,
+            "creator": "Elite Surfaces",
+            "styleDescription": "Timeless elegance for luxury interiors",
+            "tags": [
+                "White",
+                "Luxury",
+                "Classic"
+            ]
+        },
+        {
+            "id": "tile_004",
+            "title": "Terracotta Rustic Tile",
+            "description": "Warm earthy terracotta flooring tile",
+            "image": "https://images.unsplash.com/photo-1592928302636-c83cf1a1c4b0",
+            "category": "terracotta",
+            "price": 35.99,
+            "currency": "USD",
+            "dimensions": "50x50 cm",
+            "material": "Clay",
+            "inStock": true,
+            "creator": "RusticBuild",
+            "styleDescription": "Mediterranean-inspired rustic aesthetics",
+            "tags": [
+                "Rustic",
+                "Warm",
+                "Earthy"
+            ]
+        },
+        {
+            "id": "tile_005",
+            "title": "Geometric Pattern Tile",
+            "description": "Modern geometric design tile",
+            "image": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+            "category": "decorative",
+            "price": 60.0,
+            "currency": "USD",
+            "dimensions": "60x60 cm",
+            "material": "Ceramic",
+            "inStock": true,
+            "creator": "PatternWorks",
+            "styleDescription": "Bold patterns perfect for statement walls",
+            "tags": [
+                "Geometric",
+                "Modern",
+                "Decorative"
+            ]
+        },
+        {
+            "id": "tile_006",
+            "title": "Black Granite Tile",
+            "description": "Durable granite tile with polished finish",
+            "image": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+            "category": "granite",
+            "price": 80.25,
+            "currency": "USD",
+            "dimensions": "90x90 cm",
+            "material": "Granite",
+            "inStock": false,
+            "creator": "StoneEdge Ltd.",
+            "styleDescription": "High-end dark aesthetic for luxury spaces",
+            "tags": [
+                "Black",
+                "Luxury",
+                "Polished"
+            ]
+        },
+        {
+            "id": "tile_007",
+            "title": "Wood Texture Tile",
+            "description": "Natural wood-look porcelain tile",
+            "image": "https://images.unsplash.com/photo-1618221381711-42ca8ab6e908",
+            "category": "porcelain",
+            "price": 50.75,
+            "currency": "USD",
+            "dimensions": "120x20 cm",
+            "material": "Porcelain",
+            "inStock": true,
+            "creator": "NatureTiles",
+            "styleDescription": "Brings warmth of wood with durability of tile",
+            "tags": [
+                "Wood",
+                "Natural",
+                "Warm"
+            ]
+        },
+        {
+            "id": "tile_008",
+            "title": "Glossy White Tile",
+            "description": "Simple glossy white wall tile",
+            "image": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+            "category": "ceramic",
+            "price": 25.0,
+            "currency": "USD",
+            "dimensions": "30x60 cm",
+            "material": "Ceramic",
+            "inStock": true,
+            "creator": "CleanSpace Tiles",
+            "styleDescription": "Minimal and clean for modern kitchens",
+            "tags": [
+                "White",
+                "Glossy",
+                "Minimal"
+            ]
+        },
+        {
+            "id": "tile_009",
+            "title": "Blue Mosaic Tile",
+            "description": "Small mosaic tiles with vibrant blue tones",
+            "image": "https://images.unsplash.com/photo-1598300053653-9a9c8f2a49d6",
+            "category": "mosaic",
+            "price": 65.99,
+            "currency": "USD",
+            "dimensions": "30x30 cm",
+            "material": "Glass",
+            "inStock": true,
+            "creator": "AquaDesign",
+            "styleDescription": "Perfect for pools and bathrooms",
+            "tags": [
+                "Blue",
+                "Mosaic",
+                "Vibrant"
+            ]
+        },
+        {
+            "id": "tile_010",
+            "title": "Beige Sandstone Tile",
+            "description": "Soft beige sandstone tile for warm interiors",
+            "image": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+            "category": "stone",
+            "price": 48.5,
+            "currency": "USD",
+            "dimensions": "70x70 cm",
+            "material": "Sandstone",
+            "inStock": true,
+            "creator": "Earthy Interiors",
+            "styleDescription": "Natural sandy texture with warm tones",
+            "tags": [
+                "Beige",
+                "Natural",
+                "Warm"
+            ]
+        },
+        {
+            "id": "tile_011",
+            "title": "Hexagon Modern Tile",
+            "description": "Stylish hexagonal tile design",
+            "image": "https://images.unsplash.com/photo-1618221639244-c1a8502c0eb9",
+            "category": "decorative",
+            "price": 58.0,
+            "currency": "USD",
+            "dimensions": "40x40 cm",
+            "material": "Ceramic",
+            "inStock": true,
+            "creator": "ShapeStudio",
+            "styleDescription": "Trendy geometric design for modern homes",
+            "tags": [
+                "Hexagon",
+                "Modern",
+                "Trendy"
+            ]
+        },
+        {
+            "id": "tile_012",
+            "title": "Dark Concrete Tile",
+            "description": "Concrete-look tile with urban finish",
+            "image": "https://images.unsplash.com/photo-1600607687644-c94bf6f6b7f3",
+            "category": "concrete",
+            "price": 52.0,
+            "currency": "USD",
+            "dimensions": "80x80 cm",
+            "material": "Concrete",
+            "inStock": true,
+            "creator": "UrbanCore",
+            "styleDescription": "Industrial loft-style flooring",
+            "tags": [
+                "Concrete",
+                "Industrial",
+                "Dark"
+            ]
+        },
+        {
+            "id": "tile_013",
+            "title": "Patterned Vintage Tile",
+            "description": "Vintage patterned tile with artistic touch",
+            "image": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+            "category": "decorative",
+            "price": 62.3,
+            "currency": "USD",
+            "dimensions": "60x60 cm",
+            "material": "Ceramic",
+            "inStock": true,
+            "creator": "VintageTiles",
+            "styleDescription": "Classic retro vibe for artistic interiors",
+            "tags": [
+                "Vintage",
+                "Pattern",
+                "Artistic"
+            ]
+        },
+        {
+            "id": "tile_014",
+            "title": "Luxury Gold Accent Tile",
+            "description": "Premium tile with gold accent detailing",
+            "image": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+            "category": "luxury",
+            "price": 120.0,
+            "currency": "USD",
+            "dimensions": "60x60 cm",
+            "material": "Porcelain",
+            "inStock": false,
+            "creator": "LuxuryTiles Inc.",
+            "styleDescription": "High-end decorative tile with gold highlights",
+            "tags": [
+                "Gold",
+                "Luxury",
+                "Premium"
+            ]
+        }
+    ]
+}
